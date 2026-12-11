@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "macfiles"
+version = "1.0.0"
+description = "Read-only copies of Mac Notes, Reminders, Calendar, Mail and Messages for AI agents"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "pillow>=12.3.0",
+    "markdownify>=1.2.3",
+    "markdown-it-py>=4.2.0",
+]
+
+[project.scripts]
+macfiles = "macfiles.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/macfiles"]
+artifacts = ["src/macfiles/data/*"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"skills/macfiles/SKILL.md" = "macfiles/data/skills/macfiles/SKILL.md"
+
+[tool.hatch.build.hooks.custom]
+path = "scripts/build_hook.py"

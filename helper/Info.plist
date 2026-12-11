@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>org.macfiles.eventkit</string>
+	<key>CFBundleName</key>
+	<string>macfiles-eventkit</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>macfiles reads your calendar to make copies you and your AI agents can search. It has no command that changes it.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>macfiles reads your reminders to make copies you and your AI agents can search. It has no command that changes them.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>macfiles reads your reminders to make copies you and your AI agents can search. It has no command that changes them.</string>
+</dict>
+</plist>
