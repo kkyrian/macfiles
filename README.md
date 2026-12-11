@@ -35,14 +35,21 @@ copies/
 └── messages/        one file per conversation per month
 ```
 
-Example file paths inside `copies/`:
+For example, inside `reminders/` and `mail/`:
 
 ```text
-notes/iCloud/Projects/Launch notes--a1b2c3.md
-reminders/iCloud/Errands/Send Sam the lease draft--d4e5f6.md
-calendar/2026-12/2026-12-11.md
-mail/Work/INBOX/2026-12/2026-12-10-lease-draft--7890ab.md
-messages/Sam--c1d2e3/2026-12.md
+reminders/
+├── README.md
+└── iCloud/
+    └── Errands/
+        └── Send Sam the lease draft--d4e5f6.md
+
+mail/
+├── README.md
+└── Work/
+    └── INBOX/
+        └── 2026-12/
+            └── 2026-12-10-lease-draft--7890ab.md
 ```
 
 Each folder includes its own `README.md` with the last refresh time, frontmatter fields, and search recipes. Point your agent at the `copies` folder and it can query across all five apps at once:
