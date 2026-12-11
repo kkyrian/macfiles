@@ -19,7 +19,7 @@ brew install kkyrian/tap/macfiles
 macfiles setup
 ```
 
-`macfiles setup` walks through macOS permissions, creates your initial copies, and prints the folder path to share with your agent. Run `macfiles refresh` anytime to update what changed.
+`macfiles setup` walks through macOS permissions, creates your initial copies, and prints the folder path to share with your agent. To enable only specific apps, run `macfiles setup --sources reminders,calendar` (or turn any source off later with `macfiles configure <source> --off`). Run `macfiles refresh` anytime to update what changed.
 
 ## What you get
 
