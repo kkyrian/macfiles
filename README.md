@@ -1,8 +1,8 @@
 # macfiles
 
-Read-only Markdown copies of your Mac's Notes, Reminders, Calendar, Mail and Messages, built for you and your AI agent.
+A local, read-only personal context layer for AI agents on macOS.
 
-macfiles stages all five apps into one local folder that any coding agent can search with standard shell tools, with no server or plugin to maintain. Read the full idea behind this approach in [Preparing Resources for Agents](https://kkyrian.com/writing/preparing-resources).
+macfiles turns your Apple Notes, Reminders, Calendar, Mail and Messages into one structured folder of clean Markdown files. Any coding agent (Claude Code, Codex, Cursor, or a local model) can search across all five apps with standard shell tools, with no server or plugin to maintain. Read the idea behind this approach in [Preparing Resources for Agents](https://kkyrian.com/writing/preparing-resources).
 
 ## Set up with your agent
 
